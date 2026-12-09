@@ -33,7 +33,7 @@ If a variable is already set in the pipeline, it will be used instead of the val
 ```
 ...
 
-import { Ce } from "@cimo/environment/dist/src/Main";
+import { Ce } from "@cimo/environment/dist/src/Main.js";
 
 ...
 
@@ -51,7 +51,7 @@ export const SECRET = Ce.checkVariable("SECRET"); // Available only on backend
 ```
 ...
 
-const { Ce } = require("cimo@/environment/dist/src/Main");
+const { Ce } = require("@cimo/environment/dist/src/Main");
 
 ...
 
